@@ -11,7 +11,7 @@ cannot be added as a marketplace directly. This repo packages it as one.
 /plugin install game-studios@game-studios-marketplace
 ```
 
-Then open your game project folder and run:
+49 agents and 78 skills are available right after install. Then open your game project folder and run:
 
 ```
 /game-studios:setup

@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "[ -d .claude/scripts ] || echo 'Game Studios: this folder has no Game Studios project files yet (.claude/scripts, .claude/docs, project.yaml). Most game-studios skills read them. Before using them, run /game-studios:setup once to install the template here.'"
+          }
+        ]
+      }
+    ]
+  }
+}
