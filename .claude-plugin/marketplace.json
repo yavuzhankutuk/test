@@ -1,0 +1,21 @@
+{
+  "name": "game-studios-marketplace",
+  "owner": { "name": "yavuzhankutuk" },
+  "metadata": {
+    "description": "Marketplace wrapper for Claude Code Game Studios (MIT, by Donchitos)",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "game-studios",
+      "source": "./plugins/game-studios",
+      "description": "Installs the Claude Code Game Studios template (49 agents, 70+ skills, hooks) into the current project.",
+      "version": "1.3.0",
+      "author": { "name": "Donchitos" },
+      "homepage": "https://github.com/donchitos/claude-code-game-studios",
+      "license": "MIT",
+      "category": "development",
+      "keywords": ["gamedev", "godot", "unity", "unreal", "agents"]
+    }
+  ]
+}
