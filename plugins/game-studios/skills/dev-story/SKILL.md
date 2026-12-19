@@ -90,13 +90,13 @@ are what the programmer reads instead. Compare the ADR's `version` with the stor
   `unversioned`: trust the story. Note the last two in the summary ("summary
   trusted unverified").
 - they differ, or the ADR is `unversioned` but the story names a date: read
-  `references/version-mismatch.md`. On a match, do not load it.
+  `.claude/skills/dev-story/references/version-mismatch.md`. On a match, do not load it.
 
 Never treat an absent stamp as a stale one: unknown falls back to the story, and
 `/story-readiness` and `/code-review` are the checks that catch drift later.
 
 **The manifest.** When it exists, compare its `Manifest Version` line with the
-story's. They differ: read `references/version-mismatch.md`.
+story's. They differ: read `.claude/skills/dev-story/references/version-mismatch.md`.
 
 **Dependencies.** For each path on the story's Depends on line,
 `bash .claude/scripts/story-facts.sh <path>`. Not `COMPLETE`: ask "[this story]
@@ -235,7 +235,7 @@ command, the exit code and any error lines:
   `commands.test` names when its file name says godot (a wrapper such as `bash
   run-tests.sh` is not the editor), else `engine.path`, else `godot`. Never search the disk for
   one: when none of the three runs, the check is not verified.
-- **Unity, Unreal:** read `references/engine-checks.md`.
+- **Unity, Unreal:** read `.claude/skills/dev-story/references/engine-checks.md`.
 - **Web:** the game's own smoke script, whenever `package.json` has a `smoke`
   script: `npm run smoke`, after every story, a grown game's too. The scaffold's is
   the type check (`tsc --noEmit`) and the single-file build, then Playwright's

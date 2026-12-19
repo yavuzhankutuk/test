@@ -1,6 +1,6 @@
 {
   "name": "game-studios",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "description": "Claude Code Game Studios: 49 game-dev agents and 78 skills. Run /game-studios:setup once per project to install the support files.",
   "author": { "name": "Donchitos" },
   "homepage": "https://github.com/donchitos/claude-code-game-studios",

@@ -30,7 +30,7 @@ appropriate design or architecture documentation. Use this when:
 - `architecture` → Generate an Architecture Decision Record (ADR)
 - `concept` → Generate a concept document from prototype
 - `brief` → The one-page brief of a browser game someone already made (an `.html` file or a
-  folder with `index.html`), its Features marked built. **Read `references/from-a-game.md` now
+  folder with `index.html`), its Features marked built. **Read `.claude/skills/reverse-document/references/from-a-game.md` now
   and follow it**: it takes the place of Phases 2 to 7 for a game. For any other type, do not
   load it.
 
@@ -204,7 +204,7 @@ Based on type, use appropriate template:
 | `design` | `templates/design-doc-from-implementation.md` | `design/gdd/[system-name].md` |
 | `architecture` | `templates/architecture-doc-from-code.md` | `docs/architecture/[decision-name].md` |
 | `concept` | `templates/concept-doc-from-prototype.md` | `prototypes/[name]/CONCEPT.md` or `design/concepts/[name].md` |
-| `brief` | `.claude/docs/templates/game-brief.md` (`references/from-a-game.md`) | `prototypes/[name]/brief.md`, and `design/game-brief.md` |
+| `brief` | `.claude/docs/templates/game-brief.md` (`.claude/skills/reverse-document/references/from-a-game.md`) | `prototypes/[name]/brief.md`, and `design/game-brief.md` |
 
 **The `design` output scales with the workflow tier** (resolved in Phase 1):
 - **`full`** — generate a full 8-section GDD.

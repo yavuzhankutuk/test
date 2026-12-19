@@ -95,7 +95,7 @@ NOT ASSESSED — stop:
 
 ## Phase 3: Diagnose
 
-Read the full skill: `.claude/skills/[name]/SKILL.md` and every file in its `references/` folder,
+Read the full skill: `.claude/skills/[name]/SKILL.md` and every file in its `.claude/skills/skill-improve/references/` folder,
 if it has one — the longest skills keep each phase there. Name the file each
 gap is in.
 
@@ -126,8 +126,8 @@ Show the full combined diagnosis to the user before proposing any changes.
 
 Write a targeted fix for each failure and warning. Show the proposed changes
 as clearly marked before/after blocks. Only change what is failing — do not
-rewrite sections that are passing. In a skill with a `references/` folder, a
-fix to a phase's steps goes in that phase's `references/` file, not back into
+rewrite sections that are passing. In a skill with a `.claude/skills/skill-improve/references/` folder, a
+fix to a phase's steps goes in that phase's `.claude/skills/skill-improve/references/` file, not back into
 `SKILL.md`; the question below then names each file the fix changes.
 
 Ask: "May I write this improved version to `.claude/skills/[name]/SKILL.md`?"
@@ -142,7 +142,7 @@ Record the current content of each file the fix changes — the exact text, kept
 in this conversation — so Phase 6 can restore it.
 
 Write the improved skill to `.claude/skills/[name]/SKILL.md`, and to each
-`references/` file the fix changes.
+`.claude/skills/skill-improve/references/` file the fix changes.
 
 Re-run `/skill-test static [name]` and record the new static score — measured by that run, never stated from the edit.
 If a category was assigned, also re-run `/skill-test category [name]` and record the new category score.

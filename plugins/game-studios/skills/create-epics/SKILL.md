@@ -164,7 +164,7 @@ answered.
 
 Read the `review_gate` line above. `skill-gates=skip` (solo or lean): no agent; note
 `PR-EPIC skipped — [Solo | Lean] mode` in the reply and the closing block.
-`skill-gates=run`: read `references/pr-epic-gate.md` and
+`skill-gates=run`: read `.claude/skills/create-epics/references/pr-epic-gate.md` and
 `.claude/docs/director-gates.md`, and run it now, after every epic in scope is
 defined and before any write. On a skip, do not load it.
 

@@ -77,15 +77,15 @@ for the filename (e.g., "Main Menu" becomes `main-menu`).
 
 ## 2. Gather Context (Read Phase)
 
-**Read `references/2-gather-context.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
+**Read `.claude/skills/ux-design/references/2-gather-context.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
 
 ## 3. Create File Skeleton
 
-**Read `references/3-file-skeleton.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
+**Read `.claude/skills/ux-design/references/3-file-skeleton.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
 
 ## 4. Section-by-Section Authoring
 
-**Read `references/4-authoring.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
+**Read `.claude/skills/ux-design/references/4-authoring.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
 
 ### Section guidance — read the ONE file for the active mode
 
@@ -95,13 +95,13 @@ the other two.**
 
 | Mode | Guidance file |
 |------|---------------|
-| UX Spec (screen or flow) | `references/sections-ux-spec.md` |
-| HUD Design | `references/sections-hud.md` |
-| Interaction Pattern Library | `references/sections-patterns.md` |
+| UX Spec (screen or flow) | `.claude/skills/ux-design/references/sections-ux-spec.md` |
+| HUD Design | `.claude/skills/ux-design/references/sections-hud.md` |
+| Interaction Pattern Library | `.claude/skills/ux-design/references/sections-patterns.md` |
 | Accessibility Requirements | `.claude/docs/templates/guidance/accessibility-requirements-guide.md` |
 
 > The accessibility guidance lives under `templates/guidance/` rather than this
-> skill's `references/` because the template it documents
+> skill's `.claude/skills/ux-design/references/` because the template it documents
 > (`.claude/docs/templates/accessibility-requirements.md`) is consumed by
 > `/ux-review` and the gate files too. Same rule applies: load only the part
 > covering the section you are authoring, never the whole file.
@@ -111,7 +111,7 @@ controls the depth of each section, not which sections exist.
 
 ## 5. Cross-Reference Check
 
-**Read `references/5-crossref-handoff.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
+**Read `.claude/skills/ux-design/references/5-crossref-handoff.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
 
 ## 7. Recovery & Resume
 

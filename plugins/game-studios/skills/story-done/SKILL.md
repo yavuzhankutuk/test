@@ -254,7 +254,7 @@ Read the `review_gate` line above.
   you run `/code-review` on the implemented files?" Options: Yes — it passed or was
   approved with suggestions / No — skipping review for this story / No — I'll run
   it before the sprint close-out. The answer sets Reviewed by.
-- **`skill-gates=run`:** read `references/review-gates.md` and
+- **`skill-gates=run`:** read `.claude/skills/story-done/references/review-gates.md` and
   `.claude/docs/director-gates.md`, and run both gates now. On a skip, do not load
   it.
 
@@ -337,7 +337,7 @@ close.
    - [each call the person kept, with where it is] · kept [date]
    ```
    With no calls, the section reads `- none beyond the design`.
-3. "Close and log as tech debt": read `references/tech-debt-row.md` and add one
+3. "Close and log as tech debt": read `.claude/skills/story-done/references/tech-debt-row.md` and add one
    row per advisory deviation.
 4. `production/sprint-status.yaml`, when it exists: this story's entry gets
    `status: done` and `completed: [date]`, and the top-level `updated` gets today.
@@ -386,7 +386,7 @@ all, not even as an option: it is not on that path. With no sprint plan at
   status`.
 - Never print the Sprint Close-Out Sequence on this branch: there is no sprint.
 
-With a sprint plan: read `references/sprint-next.md`.
+With a sprint plan: read `.claude/skills/story-done/references/sprint-next.md`.
 
 **The checkpoint**, on every verdict, closed or not. Pipe the block to
 `bash .claude/scripts/session-state.sh checkpoint`, which replaces the old block:

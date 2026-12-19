@@ -27,12 +27,12 @@ when the person asks for "the art director's" review: those checks are in the
 lens and the gate file, and you apply them here.
 
 **You draft Sections 5–8 yourself, through their lenses.** What the art-director,
-UX and technical-art specialists brought is in `references/`: read
-`references/lens-art-director.md` before the first of those sections, and
+UX and technical-art specialists brought is in `.claude/skills/art-bible/references/`: read
+`.claude/skills/art-bible/references/lens-art-director.md` before the first of those sections, and
 `lens-ux-designer.md` at Section 7 and `lens-technical-artist.md` at Section 8
 only. Read each once; it stays in context for the rest of the run. Outside
-Sections 7 and 8, do not load `references/lens-ux-designer.md` or
-`references/lens-technical-artist.md`.
+Sections 7 and 8, do not load `.claude/skills/art-bible/references/lens-ux-designer.md` or
+`.claude/skills/art-bible/references/lens-technical-artist.md`.
 
 
 Every `AskUserQuestion` call follows `.claude/docs/automation-modes.md`
@@ -281,7 +281,7 @@ Write the approved section to file.
 
 ### Section 7: UI/HUD Visual Direction
 
-**Two views, written separately.** First draft the **art view** under the art lens: diegetic vs. screen-space HUD, typography direction (font personality, weight, size hierarchy), iconography style (flat/outlined/illustrated/photorealistic), animation feel for UI elements. Then read `references/lens-ux-designer.md` and write the **UX view** as its own block: does the visual direction support the interaction patterns this game requires? Flag any conflict between the art direction and readability/accessibility needs.
+**Two views, written separately.** First draft the **art view** under the art lens: diegetic vs. screen-space HUD, typography direction (font personality, weight, size hierarchy), iconography style (flat/outlined/illustrated/photorealistic), animation feel for UI elements. Then read `.claude/skills/art-bible/references/lens-ux-designer.md` and write the **UX view** as its own block: does the visual direction support the interaction patterns this game requires? Flag any conflict between the art direction and readability/accessibility needs.
 
 Show both blocks. If they conflict (e.g., the art view wants elaborate diegetic UI but the UX view finds it would reduce combat readability), surface the conflict explicitly with both positions. Do not silently resolve — use `AskUserQuestion` to let the user decide.
 
@@ -289,7 +289,7 @@ Write the approved section to file.
 
 ### Section 8: Asset Standards
 
-**Two views, written separately.** First draft the **art view** under the art lens: file format preferences, naming convention direction, texture resolution tiers, LOD level expectations, export settings philosophy. Then read `references/lens-technical-artist.md` and write the **technical view** as its own block: engine-specific hard constraints — poly count budgets per asset category, texture memory limits, material slot counts, importer constraints, anything from the performance budgets (`performance.*` in `project.yaml`, falling back to `.claude/docs/technical-preferences.md`).
+**Two views, written separately.** First draft the **art view** under the art lens: file format preferences, naming convention direction, texture resolution tiers, LOD level expectations, export settings philosophy. Then read `.claude/skills/art-bible/references/lens-technical-artist.md` and write the **technical view** as its own block: engine-specific hard constraints — poly count budgets per asset category, texture memory limits, material slot counts, importer constraints, anything from the performance budgets (`performance.*` in `project.yaml`, falling back to `.claude/docs/technical-preferences.md`).
 
 If any art preference conflicts with a technical constraint (e.g., art-director wants 4K textures but performance budget requires 2K for mobile), surface the conflict explicitly with both positions — the ideal and the constrained standard, and the tradeoff. Do not silently resolve it — use `AskUserQuestion` to let the user pick (options: the ideal standard, the constrained standard, or document both and let per-asset judgment apply). Ambiguity in asset standards is where production costs are born.
 
@@ -322,7 +322,7 @@ On either skip, ask "May I record the skipped sign-off in
 `> **Art Director Sign-Off (AD-ART-BIBLE)**: SKIPPED [date] — [solo|lean] mode`
 — the gate accepts either form as a recorded sign-off.
 
-After all sections are complete (or the scoped set from Phase 1 is complete), run gate **AD-ART-BIBLE** yourself, in this conversation — do not spawn `art-director` or any agent for it; the gate file's note that a spawned agent reads it, and director-gates.md's spawn steps, do not apply in this skill: read `.claude/docs/director-gates/ad-art-bible.md` and apply its Prompt as a checklist to the bible as written on disk (re-read it by section; do not judge from memory of your drafts), with the sign-off rules in `references/lens-art-director.md`. Name the section behind every finding. Look hardest for what is missing (a UI palette, a backup cue, a budget), not only at what is there.
+After all sections are complete (or the scoped set from Phase 1 is complete), run gate **AD-ART-BIBLE** yourself, in this conversation — do not spawn `art-director` or any agent for it; the gate file's note that a spawned agent reads it, and director-gates.md's spawn steps, do not apply in this skill: read `.claude/docs/director-gates/ad-art-bible.md` and apply its Prompt as a checklist to the bible as written on disk (re-read it by section; do not judge from memory of your drafts), with the sign-off rules in `.claude/skills/art-bible/references/lens-art-director.md`. Name the section behind every finding. Look hardest for what is missing (a UI palette, a backup cue, a budget), not only at what is there.
 
 Its inputs: the art bible path (`design/art/art-bible.md`); the game pillars and core
 fantasy; the platform and performance constraints (`platform.*` and
@@ -390,7 +390,7 @@ describe what collaborative mode requires, not universal behavior.
 Every section follows: **Question → Options → Decision → Draft (`art-director` for 1–4 and 9; its lens for 5–8) → Approval → Write to file**
 
 - Never draft a section from taste alone — Sections 1–4 and 9 come from
-  `art-director`; Sections 5–8 are drafted under their lenses in `references/`
+  `art-director`; Sections 5–8 are drafted under their lenses in `.claude/skills/art-bible/references/`
   and pass those checks before they are shown. One draft may cover several
   sections (2–4 share a call; 5–6 are drafted together).
 - Write each section to file immediately after approval — do not batch **the

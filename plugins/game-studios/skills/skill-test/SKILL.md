@@ -77,9 +77,9 @@ phases or verdict keywords to lint. Never report the agent as missing.
 
 ## Phase 2A: Static Mode — Structural Linter
 
-For each skill being tested, read its `SKILL.md` and every file in its `references/` folder
+For each skill being tested, read its `SKILL.md` and every file in its `.claude/skills/skill-test/references/` folder
 fully, and run all 7 checks on them as one skill — the longest skills keep each
-phase in `references/`. The frontmatter checks (1, 6 and 7) read `SKILL.md`.
+phase in `.claude/skills/skill-test/references/`. The frontmatter checks (1, 6 and 7) read `SKILL.md`.
 
 ### Check 1 — Required Frontmatter Fields
 The file must contain all of these in the YAML frontmatter block:
@@ -303,7 +303,7 @@ If either is missing:
 
 ### Step 2 — Read Both Files
 
-Read the skill — its `SKILL.md` and every file in its `references/` folder — or
+Read the skill — its `SKILL.md` and every file in its `.claude/skills/skill-test/references/` folder — or
 the agent file, and the test spec file, completely.
 
 ### Step 3 — Evaluate Assertions
@@ -343,7 +343,7 @@ Code loads into the agent at launch:
   place of the four skill checks below.
 
 **For a skill**, check each of the spec's **Static Assertions** against the
-skill's frontmatter and body (`SKILL.md` and its `references/` files) the same
+skill's frontmatter and body (`SKILL.md` and its `.claude/skills/skill-test/references/` files) the same
 way; a literal value is an exact
 comparison. `/skill-test static` runs only its 7 fixed checks, so a spec's own
 static lines — a verdict keyword, a phase, "May I write" before a named file —
@@ -477,7 +477,7 @@ name the missing section, and never borrow another category's metrics.
 
 ### Step 3 — Read Skill
 
-Read the skill's `SKILL.md` and every file in its `references/` folder, or the
+Read the skill's `SKILL.md` and every file in its `.claude/skills/skill-test/references/` folder, or the
 agent's `.claude/agents/[name].md`, fully,
 and the project context Phase 2B Step 3 describes — a metric met by a rule in
 `CLAUDE.md` or a file it imports is met, citing that file. Its rule for

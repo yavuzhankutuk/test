@@ -20,8 +20,8 @@ depends on `workflow`:
 
 - **`minimal`:** the Lean Brief flow below: a one-page `design/game-brief.md`, then stop. No
   discovery questions, pillars, director gates or `game-concept.md`, and do not load
-  `references/full-concept.md`.
-- **`standard` or `full`:** read `references/full-concept.md` and follow it. It writes
+  `.claude/skills/brainstorm/references/full-concept.md`.
+- **`standard` or `full`:** read `.claude/skills/brainstorm/references/full-concept.md` and follow it. It writes
   `design/gdd/game-concept.md` from `.claude/docs/templates/game-concept.md`. Its gates follow
   `.claude/docs/director-gates.md`; each director agent is given its own gate file,
   `.claude/docs/director-gates/<gate-id in lower case>.md` (`cd-pillars.md`,

@@ -241,7 +241,7 @@ UI last. For each story:
 
 Read the `review_gate` line above. `skill-gates=skip` (solo or lean): no review;
 note "QL-STORY-READY skipped — [Solo | Lean] mode" in the Phase 6 list and the
-closing block. `skill-gates=run`: read `references/qa-lead-gate.md` and
+closing block. `skill-gates=run`: read `.claude/skills/create-stories/references/qa-lead-gate.md` and
 `.claude/docs/director-gates.md`, and run it now, before the Phase 6 ask. On a skip,
 do not load it.
 

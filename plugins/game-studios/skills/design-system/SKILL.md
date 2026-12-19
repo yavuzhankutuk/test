@@ -17,35 +17,35 @@ defaults in `.claude/docs/config-resolution.md`.
 **This skill spawns no agents** — not for a section and not for the
 CD-GDD-ALIGN sign-off, even when the person asks for a specialist's or "the
 creative director's" view: what each specialist checked is in a lens file in
-`references/`, and you apply it here. (The agent files exist for other skills.)
+`.claude/skills/design-system/references/`, and you apply it here. (The agent files exist for other skills.)
 
 When this skill is invoked:
 
 ## 1. Parse Arguments & Validate
 
-**Read `references/1-parse-arguments.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
+**Read `.claude/skills/design-system/references/1-parse-arguments.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
 
 ## 2. Gather Context (Read Phase)
 
-**Read `references/2-gather-context.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
+**Read `.claude/skills/design-system/references/2-gather-context.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
 
 ## 3. Create File Skeleton
 
-**Read `references/3-file-skeleton.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
+**Read `.claude/skills/design-system/references/3-file-skeleton.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
 
 ## 4. Section-by-Section Design
 
-**Read `references/4-section-design.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
+**Read `.claude/skills/design-system/references/4-section-design.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
 
 ## 5. Post-Design Validation
 
-**Read `references/5-post-design.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
+**Read `.claude/skills/design-system/references/5-post-design.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
 
 ## 6. Specialist Routing
 
 The section steps look at the work through specialists' lenses
-(`references/lens-creative-director.md`, `references/lens-systems-designer.md`,
-`references/lens-qa-lead.md` and `references/lens-specialists.md`, each read when
+(`.claude/skills/design-system/references/lens-creative-director.md`, `.claude/skills/design-system/references/lens-systems-designer.md`,
+`.claude/skills/design-system/references/lens-qa-lead.md` and `.claude/skills/design-system/references/lens-specialists.md`, each read when
 its step says); this table picks which roles' lenses a system's Section C uses.
 You run the flow and apply each lens yourself.
 

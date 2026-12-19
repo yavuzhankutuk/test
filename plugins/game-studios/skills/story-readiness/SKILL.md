@@ -224,7 +224,7 @@ items: list both.
 
 Read the `review_gate` line above. `skill-gates=skip` (solo or lean): skip it, and
 the reply says "QL-STORY-READY skipped — [Solo | Lean] mode". `skill-gates=run`:
-read `references/qa-lead-gate.md` and `.claude/docs/director-gates.md`, and run it
+read `.claude/skills/story-readiness/references/qa-lead-gate.md` and `.claude/docs/director-gates.md`, and run it
 before reporting. On a skip, do not load it.
 
 ## Phase 6: Report and close

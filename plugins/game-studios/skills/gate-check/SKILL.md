@@ -102,39 +102,39 @@ transition; never load the others.**
 
 | Gate | Definition file |
 |------|-----------------|
-| Concept → Systems Design | `references/gate-systems-design.md` |
-| Systems Design → Technical Setup | `references/gate-technical-setup.md` |
-| Technical Setup → Pre-Production | `references/gate-pre-production.md` |
-| Pre-Production → Production | `references/gate-production.md` |
-| Production → Polish | `references/gate-polish.md` |
-| Polish → Release | `references/gate-release.md` |
+| Concept → Systems Design | `.claude/skills/gate-check/references/gate-systems-design.md` |
+| Systems Design → Technical Setup | `.claude/skills/gate-check/references/gate-technical-setup.md` |
+| Technical Setup → Pre-Production | `.claude/skills/gate-check/references/gate-pre-production.md` |
+| Pre-Production → Production | `.claude/skills/gate-check/references/gate-production.md` |
+| Production → Polish | `.claude/skills/gate-check/references/gate-polish.md` |
+| Polish → Release | `.claude/skills/gate-check/references/gate-release.md` |
 
 Each file states the `full` baseline first, then the `standard` and `minimal`
 reductions for that gate. Apply the tier resolved in Section 1.
 
 ## 2b. Workflow Tier Adjustment
 
-**Read `references/2b-workflow-tier.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
+**Read `.claude/skills/gate-check/references/2b-workflow-tier.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
 
 ## 3. Run the Gate Check
 
-**Read `references/3-run-gate-check.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
+**Read `.claude/skills/gate-check/references/3-run-gate-check.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
 
 ## 4. Collaborative Assessment
 
-**Read `references/4-assessment.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
+**Read `.claude/skills/gate-check/references/4-assessment.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
 
 ## 5. Output the Verdict
 
-**Read `references/5-verdict.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
+**Read `.claude/skills/gate-check/references/5-verdict.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
 
 ## 6. Update Stage on PASS
 
-**Read `references/6-update-stage.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
+**Read `.claude/skills/gate-check/references/6-update-stage.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
 
 ## 7. Closing Next-Step Widget
 
-**Read `references/7-next-steps.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
+**Read `.claude/skills/gate-check/references/7-next-steps.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
 
 ## Collaborative Protocol
 

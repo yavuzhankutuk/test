@@ -120,7 +120,7 @@ Name the immediate next step only. The full path waits for Phase 6, after the ri
   `/prototype --path html` as the skill to type.
 - **D, existing work, a game first:** look for a game they made elsewhere: an `.html` file up to
   two folders deep, outside `prototypes/`, `.claude/`, `docs/`, `design/`, `production/`,
-  `references/`, `node_modules/`, `dist/` and `build/`, whose page has a `<script>` and a
+  `.claude/skills/start/references/`, `node_modules/`, `dist/` and `build/`, whose page has a `<script>` and a
   `<canvas>`, `requestAnimationFrame` or an engine loader; or a folder holding such an
   `index.html` (Glob, then Grep). One to three found: offer each by name, plus "Something else".
   A pick ends on "Type `/prototype --from <path>` to begin: it brings a copy in exactly as it

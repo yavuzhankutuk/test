@@ -35,7 +35,7 @@ Modes:
 - **Engine only**: `/setup-engine unity` — engine provided, version will be looked up
 - **Web**: `/setup-engine web` — a browser game with Vite and TypeScript, at the
   versions the web scaffold pins, or an existing web project (a `package.json`),
-  recorded as it is. **Read `references/web.md` now and follow it**:
+  recorded as it is. **Read `.claude/skills/setup-engine/references/web.md` now and follow it**:
   it replaces Sections 3, 6, 7 and 7.5 for Web and gives the values Sections 4, 5
   and 5.5 write
 - **No args**: `/setup-engine` — guided mode: an existing project keeps its engine;
@@ -47,44 +47,44 @@ Modes:
 
 ## 2. Guided Mode (No Arguments)
 
-**Read `references/2-guided-mode.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
+**Read `.claude/skills/setup-engine/references/2-guided-mode.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
 
 ## 3. Look Up Current Version
 
-**Read `references/3-version.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
+**Read `.claude/skills/setup-engine/references/3-version.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
 
 ## 4. Update CLAUDE.md Technology Stack
 
-**Read `references/4-claude-md-stack.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
+**Read `.claude/skills/setup-engine/references/4-claude-md-stack.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
 
 ## 5. Populate Technical Preferences
 
-**Read `references/5-technical-preferences.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
+**Read `.claude/skills/setup-engine/references/5-technical-preferences.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
 
 ## 5.5 Populate `project.yaml` (Primary Config Store)
 
-**Read `references/5.5-project-yaml.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
+**Read `.claude/skills/setup-engine/references/5.5-project-yaml.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
 
 ## 6. Determine Knowledge Gap
 
-**Read `references/6-knowledge-gap.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
+**Read `.claude/skills/setup-engine/references/6-knowledge-gap.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
 
 ## 7. Populate Engine Reference Docs
 
-**Read `references/7-reference-docs.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
+**Read `.claude/skills/setup-engine/references/7-reference-docs.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
 
 ## 7.5 Scaffold the Engine Project
 
-**Read `references/7.5-scaffold.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
+**Read `.claude/skills/setup-engine/references/7.5-scaffold.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
 
 ## 8. Verify the CLAUDE.md Import
 
-**Read `references/8-verify.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
+**Read `.claude/skills/setup-engine/references/8-verify.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
 
 ## 9. Update Agent Instructions
 
 On Web there is no engine specialist agent: skip this section and say so
-(`references/web.md`, W7).
+(`.claude/skills/setup-engine/references/web.md`, W7).
 
 Ask: "May I add a Version Awareness section to the engine specialist agent files?" before making any edits.
 
@@ -118,11 +118,11 @@ If invoked as `/setup-engine refresh`:
 
 ## 11. Upgrade Subcommand
 
-**Read `references/11-upgrade.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
+**Read `.claude/skills/setup-engine/references/11-upgrade.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
 
 ## 12. Output Summary
 
-**Read `references/12-output-summary.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
+**Read `.claude/skills/setup-engine/references/12-output-summary.md` now and follow it** — this phase's steps are in that file, not here. Read it again if the conversation was compacted or resumed during this phase.
 
 ## Guardrails
 
@@ -134,7 +134,7 @@ If invoked as `/setup-engine refresh`:
 - If reference docs already exist for a different engine, ask before replacing
 - Always show the user what you're about to change before making CLAUDE.md edits
 - If a web search returns ambiguous results, show the user and let them decide
-- When the user chose **GDScript**: copy the GDScript CLAUDE.md template from **A1** in `references/godot-language-config.md` exactly. Do not add "C++ via GDExtension" to the Language field. GDScript projects may use GDExtension, but it is not a primary project language. The `godot-gdextension-specialist` in the routing table is available for when native extensions are needed — it does not make C++ a project language.
+- When the user chose **GDScript**: copy the GDScript CLAUDE.md template from **A1** in `.claude/skills/setup-engine/references/godot-language-config.md` exactly. Do not add "C++ via GDExtension" to the Language field. GDScript projects may use GDExtension, but it is not a primary project language. The `godot-gdextension-specialist` in the routing table is available for when native extensions are needed — it does not make C++ a project language.
 
 ---
 
@@ -143,7 +143,7 @@ If invoked as `/setup-engine refresh`:
 Moved out of this file so it costs nothing on non-Godot runs.
 
 **When the chosen engine is Godot, read**
-`references/godot-language-config.md`
+`.claude/skills/setup-engine/references/godot-language-config.md`
 and use the subsection for the chosen language:
 
 - **A1** — CLAUDE.md Technology Stack templates (GDScript / C# / Both)

@@ -156,7 +156,7 @@ specialist's type from Phase 2. It reviews in a context that did not write the
 code; that is why it stays a helper. Its brief names, as fields:
 
 - `files`: every file under review, each with its type (code, shader, UI, engine architecture)
-- `lens`: this skill's `references/lens-engine.md` as a full path (the base
+- `lens`: this skill's `.claude/skills/code-review/references/lens-engine.md` as a full path (the base
   directory this skill was started with, then that path), and the configured
   specialists whose blocks apply (`specialists.code`, `.shader`, `.ui`; a `null`
   one is left out and its files go to the Primary block). The helper reads the
